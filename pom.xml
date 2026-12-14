@@ -21,7 +21,7 @@
     <lombok.version>1.18.48</lombok.version>
     <maven-compiler-plugin>25</maven-compiler-plugin>
     <spring.version>7.1.0</spring.version>
-    <tomcat.version>11.0.29</tomcat.version>
+    <tomcat.version>11.0.30</tomcat.version>
     <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
     <tomcat7-maven-plugin.version>2.2</tomcat7-maven-plugin.version>
     <spring-boot.version>4.2.0</spring-boot.version>
